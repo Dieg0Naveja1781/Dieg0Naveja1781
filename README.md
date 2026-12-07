@@ -1,54 +1,57 @@
-# Welcome!
-<img align="center" width="1100" height="300" src="https://media.tenor.com/W3ZV-AHSsGsAAAAd/rain-world-raining.gif">
+# Hi there, I'm Diego Armando Naveja López 👋
 
-Actualmente estudio la carrera de (***Ingeniería en Computación***). Realmente nunca tuve la intención de estudiar esto en primer lugar, pero por obras del destino terminé aquí, y la verdad es que me agrada bastante lo que se estudia y aprende en esta área de la informática :).
+**Computer Engineering Student | Full-Stack & Mobile Developer**  
+Passionate about turning complex problems into scalable software, clean APIs, and structured relational databases.
 
-Espero poder mejorar mis habilidades y trabajar para construir un mejor futuro.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diego-armando-naveja-lopez)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:diegoanavejal@gmail.com)
 
-## Metas
-> - Desarrollar software innovador y práctico.
-> - Aprovechar las tecnologías para mejorar la calidad de vida y resolver problemáticas.
-> - Aprender y mejorar constantemente.
+---
 
-## Sobre mí
-![Monokuma!](https://media.tenor.com/o9p2N9FmJZwAAAAi/dance-moves-monokuma.gif)
+### 🚀 Quick Bio & Current Focus
+* 🎓 Studying **B.S. in Computer Engineering** at Universidad de Guadalajara (2023 – 2027).
+* 🌱 Currently architecting **Studium**, an academic search platform powered by **FastAPI, React, and PostgreSQL**.
+* 🔍 Interested in **Fullstack Engineering, Mobile Apps, QA Testing, and Network Infrastructure**.
+* 🌐 Certified in **Cisco CCNA** (Introduction to Networks & Switching, Routing, and Wireless Essentials).
 
-- Además de la informática, me apasiona el arte, la música y la literatura (*aunque no soy experto en ninguno de esos temas*).
+---
 
-- Vengo de una familia de panaderos. Desde hace un iempo les ayudo en el negocio familiar y actualmente es mi trabajo.
+### 🛠️ Tech Stack & Tools
 
-- En mis tiempos libres suelo ver series, películas o jugar videojuegos (lo típico).
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-- Me gusta viajar y planeo visitar algunos paises del mundo.
+**Frameworks & Backend**  
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 
-### Experiencias que me han traido hasta aquí
+**Databases, Version Control & QA**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
 
-<p align="center">
-  <img width="100" height="100" src="https://media.tenor.com/jXwFHN1tXcUAAAAi/run-apple-run.gif">
-</p>
+---
 
-#### Robótica
-  - En la secundaria me metí a un pequeño curso de robótica. Usábamos pequeños robots y los programabamos para que hicieran diferentes cosas: Como seguir indicaciones, moverse libremente e incluso evitar obstáculos.
+### 💻 Featured Projects
 
-    Este fue mi primer acercamiento a la *programación*.
+| Project | Description | Tech Stack | Status |
+| :--- | :--- | :--- | :--- |
+| **[S&CSA](https://github.com/Dieg0Naveja1781)** | Full-stack academic records management system with smart document filtering and custom file organization. | `Python` `Django` `PostgreSQL` `React` | ✅ Completed |
+| **[Studium](https://github.com/Dieg0Naveja1781)** | Specialized university search engine connecting students with verified academic resources by degree. | `FastAPI` `React` `PostgreSQL` | 🚧 In Progress |
+| *Upcoming Project* | *Space reserved for future backend, data, or automation tools.* | `Coming Soon` | 📌 Planned |
 
-#### Diseño Gráfico
-  - Desde la secundaria hasata la preparatoria estuve en un taller de **Diseño Gráfico**. Aprendí algunas cosas básicas sobre edición de fotografía, creación de logtipos, marketing, etc.
+---
 
-    Lo más relevante fue un proyecto en el que yo y una compañera trabajamos con una pequeña empresa de mi pueblo para *diseñarles un anuncio publicitario y una tarjeta de presentación.*
+### 📊 GitHub Activity
 
-    A través de estos talleres me interesé por el mundo digital y todo lo que lo rodea.
-
-#### Menú Digital
-  - En la preparatoria, de nuevo yo y mi compañera (Jovana) trabajamos con una cafetería para realizar un video publicitario y un menú digital. El menú lo hicimos usando *Google Sites*.
-
-    Me gustó el resultado de nuestro [Menu Digital](https://sites.google.com/alumnos.udg.mx/restaurant-1018/inicio) para ser la primera vez que trabajaba en *desarrollo web.*
-
-#### Curso de JS
-  - Una vez que estaba decidido a estudiar esta carrera, me inscribí en un **curso gratuito de programación en Java Script.**
-
-    No lo completé, pero lo que aprendí, sumado a lo que entendía de programación, me sirvieron como base a la hora de estudiar esta Ingeniería.
-
-<p align="center">
-  <img width="400" height="200" src="https://media.tenor.com/eKQJVGxrE68AAAAi/portal-turret-are-you-still-there.gif">
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dieg0Naveja1781&show_icons=true&theme=tokyonight&hide_border=true" alt="Diego's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dieg0Naveja1781&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
